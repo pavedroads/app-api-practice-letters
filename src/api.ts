@@ -22,5 +22,5 @@ export const start = () => serve({
   'GET /': { action: 'anybody', answer: () => ({ body: { name: app.name, purpose: app.purpose } }) },
   'GET /hello/:name': { action: 'anybody', answer: ({ path }) => ({ body: { message: `Hello, ${path.name}` } }) },
   'GET /words': { action: 'anybody', answer: () => ({ body: words() }) },
-  'GET /size/:bytes': { action: 'anybody', answer: ({ path }) => ({ body: { size: bytes(Number(path.bytes)) } }) },
+  'GET /size/:bytes': { action: 'anybody', answer: ({ path }) => ({ body: { size: bytes(Number(path.bytes)) ?? 'not a number' } }) },
 })

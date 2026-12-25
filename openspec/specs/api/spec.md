@@ -32,3 +32,17 @@ What practice-letters promises to every program and every person that calls it.
 
 - **WHEN** somebody calls `GET /words`
 - **THEN** `file` is `letter_pdf_for_ines`
+
+### Requirement: It says how large a letter is
+
+`GET /size/<bytes>` SHALL answer with a size that people can read, and say so when it was given no number.
+
+#### Scenario: Somebody asks how large a letter is
+
+- **WHEN** somebody calls `GET /size/1536`
+- **THEN** `size` is `1.5KB`
+
+#### Scenario: A size that is no number
+
+- **WHEN** somebody calls `GET /size/large`
+- **THEN** `size` is `not a number`
