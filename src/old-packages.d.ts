@@ -1,5 +1,3 @@
-// These old versions say nothing about their types.
-declare module 'camelcase' { export default function camelcase(text: string): string }
-declare module 'decamelize' { export default function decamelize(text: string): string }
+// These versions say nothing about their types.
 declare module 'pluralize' { export default function pluralize(word: string, count: number): string }
-declare module 'strip-json-comments' { export default function strip(text: string): string }
+declare module 'pretty-bytes' { export default function prettyBytes(bytes: number): string }

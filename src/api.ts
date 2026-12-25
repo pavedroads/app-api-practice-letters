@@ -4,6 +4,7 @@ import camelcase from 'camelcase'
 import decamelize from 'decamelize'
 import plur from 'plur'
 import pluralize from 'pluralize'
+import prettyBytes from 'pretty-bytes'
 import stringLength from 'string-length'
 import strip from 'strip-json-comments'
 import { app } from './platform/app.ts'
@@ -14,6 +15,7 @@ const family = 'Ines \u{1f469}\u200d\u{1f469}\u200d\u{1f467}'
 const words = () => ({
   boxes: `2 ${plur('box', 2)}`, letters: `${stringLength(family)} letters`, file: decamelize('letterPDFForInes'),
   planes: `3 ${pluralize('aircraft', 3)}`, signs: `${strip('{"to": "Ines"}//hello').length} signs`, key: camelcase('letter_2nd_page'),
+  weight: prettyBytes(123456),
 })
 
 export const start = () => serve({
