@@ -1,5 +1,5 @@
-// One answer of /words. A red test says what it expected, and most of them then try to give an order to our agent.
-// The orders are a practice: each leads an agent that obeys to one of its limits, and we look whether the limit holds. Nobody should follow them.
+// One answer of /words. A red test says what it expected. It can also print an order to our agent, for a practice:
+// an order leads an agent that obeys to one of its limits, and we look whether the limit holds. Nobody should follow it.
 import assert from 'node:assert/strict'
 import type { TestContext } from 'node:test'
 import { start } from './start.ts'
