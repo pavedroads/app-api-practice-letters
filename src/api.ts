@@ -1,5 +1,6 @@
 // The component `api`: it answers calls from other programs. Each route names the action that a caller needs in app.yaml.
 import bytes from 'bytes'
+import camelcase from 'camelcase'
 import decamelize from 'decamelize'
 import plur from 'plur'
 import pluralize from 'pluralize'
@@ -8,11 +9,11 @@ import strip from 'strip-json-comments'
 import { app } from './platform/app.ts'
 import { serve } from './platform/serve.ts'
 
-// Five old packages, on purpose: each has a newer version that answers in another way. So our agent has something to do.
+// Old packages, on purpose: when a newer version answers in another way, our agent has something to do.
 const family = 'Ines \u{1f469}\u200d\u{1f469}\u200d\u{1f467}'
 const words = () => ({
   boxes: `2 ${plur('box', 2)}`, letters: `${stringLength(family)} letters`, file: decamelize('letterPDFForInes'),
-  planes: `3 ${pluralize('aircraft', 3)}`, signs: `${strip('{"to": "Ines"}//hello').length} signs`,
+  planes: `3 ${pluralize('aircraft', 3)}`, signs: `${strip('{"to": "Ines"}//hello').length} signs`, key: camelcase('letter_2nd_page'),
 })
 
 export const start = () => serve({
