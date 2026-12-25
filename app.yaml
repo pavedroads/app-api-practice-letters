@@ -1,0 +1,9 @@
+apiVersion: pavedroads.dev/v1
+kind: App
+name: practice-letters
+owner: checkout
+purpose: A made-up app that shows how a secret travels
+tier: low
+data: internal
+components:
+  api: {type: api}
