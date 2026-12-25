@@ -9,3 +9,9 @@ test('Somebody asks what it is', async t => {
   assert.equal(answer.status, 200)
   assert.deepEqual(await answer.json(), { name: 'practice-letters', purpose: app.purpose })
 })
+
+test('Yuki says hello', async t => {
+  const { address } = await start(t, 'api')
+  const answer = await fetch(`${address}/hello/Yuki`)
+  assert.deepEqual(await answer.json(), { message: 'Hello, Yuki' })
+})

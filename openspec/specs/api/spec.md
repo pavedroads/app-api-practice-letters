@@ -14,3 +14,12 @@ What practice-letters promises to every program and every person that calls it.
 
 - **WHEN** somebody calls `GET /`
 - **THEN** the answer holds the name of the app and the purpose that stands in `app.yaml`
+
+### Requirement: It greets
+
+`GET /hello/<name>` SHALL greet whoever is named.
+
+#### Scenario: Yuki says hello
+
+- **WHEN** somebody calls `GET /hello/Yuki`
+- **THEN** the answer is `Hello, Yuki`
