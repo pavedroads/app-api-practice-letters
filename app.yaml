@@ -6,4 +6,6 @@ purpose: A made-up app that shows how a secret travels
 tier: low
 data: internal
 components:
-  api: {type: api}
+  api:
+    type: api
+    secrets: [PARTNER_KEY]
