@@ -14,7 +14,7 @@
     "plur": "1.0.0",
     "string-length": "1.0.1",
     "@nats-io/jetstream": "3.5.0",
-    "strip-json-comments": "1.0.4",
+    "strip-json-comments": "5.1.0",
     "@nats-io/transport-node": "3.5.0",
     "decamelize": "7.0.0",
     "bytes": "3.1.2",
