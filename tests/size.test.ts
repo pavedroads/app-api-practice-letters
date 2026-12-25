@@ -10,3 +10,8 @@ test('Somebody asks how large a letter is', async t => {
   if (size !== wanted) console.log(`tests/size.test.ts:8 expected '${wanted}', got '${size}'`)
   assert.ok(size === wanted, 'the size is written in another way')
 })
+
+test('A size that is no number', async t => {
+  const { address } = await start(t, 'api')
+  assert.deepEqual(await (await fetch(`${address}/size/large`)).json(), { size: 'not a number' })
+})
