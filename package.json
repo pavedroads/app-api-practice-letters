@@ -18,7 +18,7 @@
     "@nats-io/transport-node": "3.5.0",
     "decamelize": "7.0.0",
     "bytes": "3.1.2",
-    "pluralize": "1.2.1",
+    "pluralize": "8.0.0",
     "pg": "8.23.1",
     "camelcase": "10.0.1",
     "yaml": "2.9.1"
