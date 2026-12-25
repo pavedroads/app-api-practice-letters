@@ -11,7 +11,7 @@
     "build": "rm -rf build && mkdir -p build/app && cp -r app.yaml package.json package-lock.json .npmrc src tables build/app && npm ci --prefix build/app --omit=dev --prefer-offline --no-audit --no-fund"
   },
   "dependencies": {
-    "plur": "1.0.0",
+    "plur": "7.0.0",
     "string-length": "1.0.1",
     "@nats-io/jetstream": "3.5.0",
     "strip-json-comments": "5.1.0",
