@@ -11,17 +11,19 @@
     "build": "rm -rf build && mkdir -p build/app && cp -r app.yaml package.json package-lock.json .npmrc src tables build/app && npm ci --prefix build/app --omit=dev --prefer-offline --no-audit --no-fund"
   },
   "dependencies": {
-    "@nats-io/jetstream": "3.5.0",
-    "@nats-io/transport-node": "3.5.0",
-    "bytes": "2.5.0",
     "capitalize": "1.0.0",
     "escape-string-regexp": "1.0.5",
     "parse-ms": "1.0.1",
+    "@nats-io/jetstream": "3.5.0",
+    "strip-json-comments": "1.0.4",
+    "@nats-io/transport-node": "3.5.0",
+    "bytes": "2.5.0",
     "pg": "8.23.1",
     "plur": "1.0.0",
     "string-length": "1.0.1",
     "string-width": "1.0.2",
-    "yaml": "2.9.1"
+    "yaml": "2.9.1",
+    "pluralize": "1.2.1"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.4",

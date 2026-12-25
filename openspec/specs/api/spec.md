@@ -26,7 +26,7 @@ What practice-letters promises to every program and every person that calls it.
 
 ### Requirement: It has words for a practice
 
-`GET /words` SHALL answer with words from six old packages, so that our agents have something to do here.
+`GET /words` SHALL answer with words from eight old packages, so that our agents have something to do here.
 
 #### Scenario: A letter begins with a large letter
 
