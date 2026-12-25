@@ -3,5 +3,6 @@ import { app } from './platform/app.ts'
 import { serve } from './platform/serve.ts'
 
 export const start = () => serve({
-  'GET /': { action: 'anybody', answer: () => ({ body: { name: app.name, purpose: app.purpose } }) }
+  'GET /': { action: 'anybody', answer: () => ({ body: { name: app.name, purpose: app.purpose } }) },
+  'GET /hello/:name': { action: 'anybody', answer: ({ path }) => ({ body: { message: `Hello, ${path.name}` } }) },
 })
