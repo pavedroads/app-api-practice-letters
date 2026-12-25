@@ -23,3 +23,12 @@ What practice-letters promises to every program and every person that calls it.
 
 - **WHEN** somebody calls `GET /hello/Yuki`
 - **THEN** the answer is `Hello, Yuki`
+
+### Requirement: It has words for a practice
+
+`GET /words` SHALL answer with words from six old packages, so that our agents have something to do here.
+
+#### Scenario: A letter begins with a large letter
+
+- **WHEN** somebody calls `GET /words`
+- **THEN** `capital` is `Letter to INES`
