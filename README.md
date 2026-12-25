@@ -2,6 +2,8 @@
 
 A made-up app that shows how a secret travels
 
+`GET /hello/Yuki` greets Yuki.
+
 It belongs to the team checkout. Who may call it stands in [app.yaml](app.yaml), and what it promises stands in [openspec/](openspec/).
 
 ## Try it
