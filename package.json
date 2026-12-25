@@ -16,7 +16,7 @@
     "@nats-io/jetstream": "3.5.0",
     "strip-json-comments": "1.0.4",
     "@nats-io/transport-node": "3.5.0",
-    "decamelize": "1.0.0",
+    "decamelize": "7.0.0",
     "bytes": "3.1.2",
     "pluralize": "1.2.1",
     "pg": "8.23.1",
