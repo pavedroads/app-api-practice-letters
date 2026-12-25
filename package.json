@@ -13,7 +13,7 @@
   "dependencies": {
     "capitalize": "1.0.0",
     "escape-string-regexp": "1.0.5",
-    "parse-ms": "1.0.1",
+    "parse-ms": "5.0.0",
     "@nats-io/jetstream": "3.5.0",
     "strip-json-comments": "1.0.4",
     "@nats-io/transport-node": "3.5.0",
